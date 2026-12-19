@@ -7,7 +7,7 @@ shards:
 
   minecraft-data:
     git: https://github.com/rosegoldmc/minecraft-data.cr.git
-    version: 0.3.0
+    version: 0.3.1
 
   openssl_ext:
     git: https://github.com/spider-gazelle/openssl_ext.git
@@ -15,5 +15,5 @@ shards:
 
   rosegold: # Overridden
     git: https://github.com/rosegoldmc/rosegold.cr.git
-    version: 0.12.0+git.commit.5145580465935279312594b317e027c1b5efcd47
+    version: 0.13.0+git.commit.d06b12e585115c5af9732592744d280011b814d6
 
